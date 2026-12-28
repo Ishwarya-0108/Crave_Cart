@@ -1,0 +1,34 @@
+[
+  {
+    "id": "c92d80da-3d57-4a4a-af1e-672bb8c6d9d4",
+    "customerName": "ishwarya",
+    "address": "IARE college dundigal",
+    "phone": "2346570876",
+    "items": [
+      {
+        "foodId": "fc0f372b-2dad-44bc-90f5-07d12e71d20d",
+        "name": "shawarma",
+        "price": 149,
+        "quantity": 1,
+        "image": "/images/food-placeholder.jpg"
+      },
+      {
+        "foodId": "f1",
+        "name": "Paneer Tikka Wrap",
+        "price": 159,
+        "quantity": 1,
+        "image": "/images/paneer-wrap.jpg"
+      },
+      {
+        "foodId": "f5",
+        "name": "Masala Dosa",
+        "price": 99,
+        "quantity": 1,
+        "image": "/images/dosa.jpg"
+      }
+    ],
+    "total": 407,
+    "status": "Received",
+    "createdAt": "2026-12-28T05:11:35.446Z"
+  }
+]
